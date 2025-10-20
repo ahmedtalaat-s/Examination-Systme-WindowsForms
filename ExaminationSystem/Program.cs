@@ -25,6 +25,7 @@ namespace ExaminationSystem
 
             services.AddDbContext<ExaminationContext>();
 
+
             services.AddScoped<IAuthentications, AuthenticationService>();
             services.AddScoped<IAdmin, AdminService>();
             services.AddScoped<ITeacher, TeacherService>();

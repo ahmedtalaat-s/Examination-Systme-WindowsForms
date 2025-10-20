@@ -26,6 +26,7 @@ namespace ExaminationSystem
             
 
             return services.BuildServiceProvider();
+
         }
     }
 }
