@@ -17,6 +17,7 @@ namespace ExaminationSystem
             var services = new ServiceCollection();
 
             // Register DbContext
+
             services.AddDbContext<ExaminationContext>(options =>
                 options.UseSqlServer("Your_Connection_String"));
 
